@@ -7,7 +7,7 @@
 
 El juego se baja y se actualiza solo. Necesita Windows 10 u 11 de 64 bits, una placa de video con Vulkan y 2,5 GB libres.
 
-SHA-256 del zip: `0986d0d5aea1fc93011c77e7e2f7227a3c56ad25b00f32236bc323956ad574d9`
+SHA-256 del zip: `a9d5fe2c3afbb2a66292e14383daacd10fcf0f117915d0114c9d263572c0fd2f`
 
 Los archivos de la carpeta `juego` están cifrados: sin el código no se pueden abrir.
 Mapa: © colaboradores de OpenStreetMap (ODbL). Los demás créditos están en [Creditos.txt](Creditos.txt).

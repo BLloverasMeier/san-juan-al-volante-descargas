@@ -18,7 +18,7 @@ Personas: MakeHuman y sus recursos (makehumancommunity.org), licencia CC0.
 Movimientos de las personas: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), creada con fondos de NSF EIA-0196217.
 Motores: simulados con engine-sim, de Ange Yaghi (github.com/ange-yaghi/engine-sim), licencia MIT.
 Gomas, frenos, choques, ambiente de la ciudad, cafe y perros: generados con ElevenLabs.
-Vehiculos, carteles, edificios emblematicos, perros y estaciones: creados para este juego.
+Vehiculos, carteles, edificios emblematicos, perros, estaciones y musica de los boliches: creados para este juego.
 
 MOTOR: Godot Engine (godotengine.org/license)
 Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
